@@ -1,0 +1,13 @@
+10 Enroll S088 SEC7 OK
+11 Enroll S090 SEC7 Waitlisted
+12 Enroll S090 SEC5 OK
+13 Enroll S073 SEC3 OK
+14 Enroll S061 SEC9 OK
+14 Enroll S073 SEC9 OK
+15 Enroll S104 SEC7 Waitlisted
+15 Drop S088 SEC7 OK
+15 Promote S104 SEC7 OK
+15 Swap S073 SEC3->SEC8 OK
+15 Close - SEC9 OK
+15 Close S061 SEC9 OK Dropped
+15 Close S073 SEC9 OK Dropped

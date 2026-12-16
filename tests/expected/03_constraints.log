@@ -1,0 +1,12 @@
+1 Enroll U2 C201 Rejected Prereq
+1 Enroll U1 C201 OK
+2 Enroll U1 M1 Rejected Conflict
+2 Enroll U1 M2 OK
+3 Enroll U1 P1 Rejected Credits
+3 Enroll U2 M1 OK
+4 Enroll U2 M2 Rejected Duplicate
+4 Enroll U2 NOPE Rejected Unknown
+5 Close - A1 OK
+6 Enroll U2 A1 Rejected Closed
+6 Drop U2 P1 Rejected NotEnrolled
+7 Enroll U2 C201 Rejected Prereq

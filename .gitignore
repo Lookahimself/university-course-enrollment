@@ -1,0 +1,8 @@
+build/
+node_modules/
+web/dist/
+*.exe
+output.txt
+docs/tools/_edge_profile_*/
+docs/tools/_*.filled.html
+docs/tools/preview/

@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.10)
+project(CourseEnrollment CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+include_directories(engine/include)
+file(GLOB ENGINE_SRC engine/src/*.cpp)
+add_executable(enroll ${ENGINE_SRC})
+add_executable(ds_tests tests/ds_tests.cpp)

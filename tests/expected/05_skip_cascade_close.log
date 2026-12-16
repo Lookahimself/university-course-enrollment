@@ -1,0 +1,21 @@
+1 Enroll K2 SA OK
+2 Enroll K1 SA Waitlisted
+2 Enroll K3 SA Waitlisted
+3 Enroll K1 SB OK
+3 Enroll K1 SC OK
+4 Drop K2 SA OK
+4 Promote K3 SA OK
+5 Open - SA OK Resized
+6 Drop K1 SC OK
+6 Promote K1 SA OK
+6 Enroll K2 SA Waitlisted
+7 Close - SA OK
+7 Close K1 SA OK Dropped
+7 Close K3 SA OK Dropped
+7 Close K2 SA Rejected SectionClosed
+8 Open - SA OK Reopened
+9 Enroll K2 SA OK
+9 Open - SE OK
+10 Enroll K1 SE OK
+10 Enroll K3 SC OK
+11 Close - NOPE Rejected Unknown

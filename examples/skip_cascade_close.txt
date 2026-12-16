@@ -1,0 +1,29 @@
+# Skipped candidate keeps its place and is promoted once its own drop frees credits;
+# close drops the roster and cancels the waitlist; reopen; brand-new section
+4 3
+0
+4
+SA A 1 100 200
+SB B 1 300 400
+SC C 2 500 600
+SD D 1 700 800
+K1 Senior 3.0 6 0
+K2 Freshman 3.0 18 0
+K3 Junior 3.0 18 0
+16
+E 1 K2 SA
+E 2 K1 SA
+E 2 K3 SA
+E 3 K1 SB
+E 3 K1 SC
+D 4 K2 SA
+O 5 SA A 2 100 200
+D 6 K1 SC
+E 6 K2 SA
+X 7 SA
+O 8 SA A 1 900 1000
+E 9 K2 SA
+O 9 SE C 1 100 200
+E 10 K1 SE
+E 10 K3 SC
+X 11 NOPE

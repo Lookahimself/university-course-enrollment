@@ -1,0 +1,25 @@
+# Validation order Prereq -> Conflict -> Credits -> Capacity, plus Duplicate/Unknown/Closed
+5 2
+1
+CS101 CS201
+5
+C201 CS201 5 100 200
+M1 MATH1 5 150 250
+M2 MATH1 5 300 400
+P1 PHYS1 5 400 500
+A1 ART1 5 500 600
+U1 Junior 3.0 6 1 CS101
+U2 Freshman 2.5 18 0
+12
+E 1 U2 C201
+E 1 U1 C201
+E 2 U1 M1
+E 2 U1 M2
+E 3 U1 P1
+E 3 U2 M1
+E 4 U2 M2
+E 4 U2 NOPE
+X 5 A1
+E 6 U2 A1
+D 6 U2 P1
+E 7 U2 C201

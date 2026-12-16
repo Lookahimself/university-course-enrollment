@@ -1,0 +1,26 @@
+# Atomic swaps: success frees a seat (promotion), failures leave the schedule unchanged
+4 3
+1
+ML AI
+5
+DB1 DB 1 100 200
+DB2 DB 1 300 400
+DB3 DB 1 150 250
+OS1 OS 2 300 400
+AI1 AI 5 600 700
+W1 Senior 3.0 9 0
+W2 Junior 3.0 9 0
+W3 Freshman 3.0 9 0
+12
+E 1 W1 DB1
+E 1 W2 DB2
+E 1 W3 DB1
+E 2 W1 OS1
+S 3 W1 DB1 DB2
+S 4 W1 DB1 DB3
+S 5 W2 DB2 DB1
+S 6 W2 DB2 AI1
+S 7 W2 OS1 DB1
+S 8 W1 DB3 DB3
+S 9 W1 OS1 DB2
+E 10 W2 OS1

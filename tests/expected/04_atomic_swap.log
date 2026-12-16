@@ -1,0 +1,13 @@
+1 Enroll W1 DB1 OK
+1 Enroll W2 DB2 OK
+1 Enroll W3 DB1 Waitlisted
+2 Enroll W1 OS1 OK
+3 Swap W1 DB1->DB2 Rejected Conflict
+4 Swap W1 DB1->DB3 OK
+4 Promote W3 DB1 OK
+5 Swap W2 DB2->DB1 Rejected Full
+6 Swap W2 DB2->AI1 Rejected Prereq
+7 Swap W2 OS1->DB1 Rejected NotEnrolled
+8 Swap W1 DB3->DB3 Rejected Invalid
+9 Swap W1 OS1->DB2 Rejected Duplicate
+10 Enroll W2 OS1 Rejected Conflict

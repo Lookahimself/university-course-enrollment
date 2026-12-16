@@ -1,0 +1,12 @@
+# A prerequisite cycle is reported as a warning at load time
+2 2
+2
+X Y
+Y X
+1
+SY Y 5 100 200
+Z Senior 3.0 18 1 X
+Q Junior 3.0 18 0
+2
+E 1 Z SY
+E 1 Q SY

@@ -1,0 +1,18 @@
+1 Enroll F0 A OK
+2 Enroll F1 A Waitlisted
+3 Enroll J1 A Waitlisted
+3 Enroll S1 A Waitlisted
+4 Enroll S2 A Waitlisted
+4 Enroll S3 A Waitlisted
+4 Enroll P1 A Waitlisted
+5 Drop F0 A OK
+5 Promote S1 A OK
+6 Drop S1 A OK
+6 Promote S3 A OK
+7 Open - A OK Resized
+7 Promote S2 A OK
+7 Promote J1 A OK
+8 Drop P1 A OK LeftWaitlist
+9 Drop S3 A OK
+9 Promote F1 A OK
+10 Enroll F1 A Rejected Duplicate
