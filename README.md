@@ -67,7 +67,7 @@ Auto-promotion uses a worklist of "dirty" sections: a section is revisited when 
 its waitlisted students releases a seat elsewhere (and may now fit). This makes cascades exact without rescanning
 every section after every event.
 
-## Input assumptions (see DECISIONS.md)
+## Input assumptions
 - Course credit hours are not in the input format: every course is worth 3 credits (`kDefaultCredits`).
 - Time slots are half-open `[start, end)`: `100 115` and `115 130` do not clash. `start-end` in one token also works.
 - Prerequisites are checked on direct edges.
